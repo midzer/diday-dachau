@@ -1,0 +1,52 @@
+---
+---
+$primary: #800080;
+$secondary: #fea300;
+$bg: #fffdfa;
+$text: #1e1e1e;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: $bg;
+  color: $text;
+}
+
+.wrap { max-width: 42rem; margin-inline: auto; padding-inline: 1rem; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: $secondary; color: $text; padding: .5rem; z-index: 1; }
+
+header {
+  background: $primary;
+  color: #fff;
+  padding: 2rem 0;
+  border-bottom: .5rem solid $secondary;
+  h1 { margin: 0; font-size: 2rem; }
+  p { margin: .25rem 0 0; }
+}
+
+h2 { margin-top: 2rem; font-size: 1.4rem; color: $primary; border-bottom: .2rem solid $secondary; }
+
+a { color: $primary; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid $text; outline-offset: 2px; }
+
+.btn {
+  display: inline-block;
+  padding: .6rem 1rem;
+  background: $primary;
+  color: #fff;
+  text-decoration: none;
+  border-radius: .25rem;
+  &:hover, &:focus-visible { background: $secondary; color: $text; }
+}
+
+address { font-style: normal; }
+ul { padding-left: 1.25rem; }
+.termine { list-style: none; padding: 0; }
+.termine li { padding: .5rem 0 .5rem .75rem; border-left: .35rem solid $secondary; margin-bottom: .75rem; }
+.termine strong { display: block; }
+
+footer { font-size: .95rem; border-top: 1px solid #ccc; margin-top: 2rem; padding-block: 1rem; }

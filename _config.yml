@@ -1,0 +1,18 @@
+title: DI.DAY Dachau
+description: DI.DAY Dachau trifft sich jeden ersten Sonntag im Monat in der Stadtbibliothek Dachau, um gemeinsam digitale Alternativen auszuprobieren.
+lang: de
+locale: de_DE
+url: "https://diday-dachau.de"
+timezone: Europe/Berlin
+
+plugins:
+  - jekyll-seo-tag
+
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

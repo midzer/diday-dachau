@@ -1,0 +1,16 @@
+# Allgemeine Angaben - hier einfach anpassen
+name: DI.DAY Dachau
+zeit: "Jeden ersten Sonntag im Monat, 10:00–12:00 Uhr"
+ort:
+  name: Stadtbibliothek Dachau – Hauptstelle
+  strasse: Max-Mannheimer-Platz 3
+  plz_ort: 85221 Dachau
+  osm: "https://www.openstreetmap.org/search?query=Max-Mannheimer-Platz%203%2C%2085221%20Dachau"
+kontakt:
+  telefon: "08131 754840"
+  telefon_link: "+498131754840"
+sonstiges:
+  - Freier Eintritt
+  - Wasser kostenlos und Kaffee (1 €)
+  - Speisen dürfen mitgebracht werden
+  - Barrierefrei

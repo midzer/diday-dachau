@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{% assign heute = site.time | date: "%Y-%m-%d" %}
+{% assign kommend = site.data.events | where_exp: "e", "e.datum >= heute" | sort: "datum" | slice: 0, 3 %}
+
+<section aria-labelledby="wer">
+  <h2 id="wer">Wer wir sind</h2>
+  <p>Wir sind ein offenes Kollektiv in Dachau und Teil von <a href="https://di.day/">DI.DAY</a> (Digital Independence Day), das von Save Social – Networks For Democracy koordiniert wird. Wir ersetzen gemeinsam digitale Angebote großer Technologiekonzerne durch unabhängigere Alternativen.</p>
+</section>
+
+<section aria-labelledby="was">
+  <h2 id="was">Was wir tun</h2>
+  <p>Jeden ersten Sonntag im Monat probieren wir gemeinsam Schritt für Schritt datenschutzfreundliche Apps und Dienste aus, zum Beispiel bei Browser, Messenger, Karten oder E-Mail. Wir helfen bei der Einrichtung und beantworten Fragen.</p>
+</section>
+
+<section aria-labelledby="wie">
+  <h2 id="wie">Alle willkommen</h2>
+  <p>Wir treffen uns in entspannter Runde. Vorkenntnisse sind nicht nötig, alle Fragen sind erwünscht, und niemand muss etwas können. Wir tauschen uns aus, was geklappt hat und wo es noch hakt, schauen auf das vergangene Jahr zurück und planen gemeinsam die Themen für 2027.</p>
+  <ul>
+    {% for s in site.data.site.sonstiges %}<li>{{ s }}</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section aria-labelledby="termine">
+  <h2 id="termine">Nächste Termine</h2>
+  {% if kommend.size > 0 %}
+  <ul class="termine">
+    {% for e in kommend %}
+    <li>
+      <strong><time datetime="{{ e.datum }}">{{ e.datum | date: "%d.%m.%Y" }}</time> – {{ e.thema }}</strong>
+      {% if e.beschreibung != "" %}{{ e.beschreibung }}{% endif %}
+      10:00–12:00 Uhr
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>Aktuell sind keine Termine eingetragen. Wir treffen uns weiterhin jeden ersten Sonntag im Monat.</p>
+  {% endif %}
+</section>
+
+<section aria-labelledby="wann">
+  <h2 id="wann">Wann und wo</h2>
+  <p><strong>{{ site.data.site.zeit }}</strong></p>
+  <address>
+    {{ site.data.site.ort.name }}<br>
+    {{ site.data.site.ort.strasse }}<br>
+    {{ site.data.site.ort.plz_ort }}
+  </address>
+  <p><a href="{{ site.data.site.ort.osm }}">Ort auf OpenStreetMap anzeigen</a></p>
+  <p><a class="btn" href="{{ '/diday-dachau.ics' | relative_url }}" download>Termine als Kalenderdatei (.ics) herunterladen</a></p>
+  <p>Alle Termine finden Sie auch im <a href="https://termine.di.day/">DI.DAY-Terminkalender</a>.</p>
+</section>
+
+<section aria-labelledby="kontakt">
+  <h2 id="kontakt">Kontakt</h2>
+  <p>Stadtbibliothek Dachau, Telefon <a href="tel:{{ site.data.site.kontakt.telefon_link }}">{{ site.data.site.kontakt.telefon }}</a>, E-Mail stadtbuecherei<span hidden>.nospam</span>@dachau.de</p>
+</section>
