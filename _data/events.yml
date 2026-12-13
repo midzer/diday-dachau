@@ -2,11 +2,11 @@
 # datum: JJJJ-MM-TT (in Anführungszeichen), Reihenfolge egal.
 # Vergangene Termine werden beim nächsten Build automatisch ausgeblendet,
 # es werden maximal 3 kommende Termine angezeigt.
-- datum: "2027-01-03"
-  thema: "Leben ohne Handy"
+- datum: "2027-01-10"
+  thema: "Dauervernetzung: Vorteile und Nachteile, Perspektiven und Grenzen"
   beschreibung: ""
 - datum: "2027-02-07"
-  thema: "Einführung in OpenStreetMap"
+  thema: "Cloud, Verschlüsselung und Backups: digitale Selbstbestimmung im Alltag"
   beschreibung: ""
 - datum: "2027-03-07"
   thema: "E-Mail"
